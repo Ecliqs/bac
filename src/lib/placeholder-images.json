@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-factory",
+      "description": "Industrial factory floor with compressors",
+      "imageUrl": "https://picsum.photos/seed/bac1/1920/1080",
+      "imageHint": "industrial factory"
+    },
+    {
+      "id": "reciprocating-compressor",
+      "description": "Reciprocating air compressor unit",
+      "imageUrl": "https://picsum.photos/seed/bac2/800/600",
+      "imageHint": "air compressor"
+    },
+    {
+      "id": "screw-compressor",
+      "description": "Industrial screw air compressor",
+      "imageUrl": "https://picsum.photos/seed/bac3/800/600",
+      "imageHint": "industrial machine"
+    },
+    {
+      "id": "about-factory",
+      "description": "BAC Compressors manufacturing facility in Coimbatore",
+      "imageUrl": "https://picsum.photos/seed/bac4/800/800",
+      "imageHint": "factory exterior"
+    },
+    {
+      "id": "custom-compressor",
+      "description": "Custom built industrial compressor system",
+      "imageUrl": "https://picsum.photos/seed/bac5/800/600",
+      "imageHint": "engineered system"
+    },
+    {
+      "id": "automobile-workshop",
+      "description": "Modern automobile workshop interior",
+      "imageUrl": "https://picsum.photos/seed/bac6/400/300",
+      "imageHint": "auto workshop"
+    },
+    {
+      "id": "manufacturing-plant",
+      "description": "Industrial manufacturing production line",
+      "imageUrl": "https://picsum.photos/seed/bac7/400/300",
+      "imageHint": "production line"
+    }
+  ]
 }
